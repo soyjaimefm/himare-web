@@ -1,6 +1,9 @@
 {
   "name": "",
   "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
@@ -10,7 +13,7 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
-    "@astrojs/vercel": "^8.0.7",
+    "@astrojs/vercel": "^9.0.5",
     "@fontsource-variable/montserrat": "^5.1.1",
     "@tailwindcss/vite": "^4.0.3",
     "astro": "^5.3.0",
